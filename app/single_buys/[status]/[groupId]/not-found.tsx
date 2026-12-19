@@ -17,7 +17,7 @@ export default function NotFound() {
         </h2>
         
         <p className="text-gray-500 mb-10 leading-relaxed">
-          The Group Buy ID you're looking for doesn't exist or has been archived. 
+          The Group Buy ID you&apos;re looking for doesn&apos;t exist or has been archived. 
           Please check the URL and try again.
         </p>
 

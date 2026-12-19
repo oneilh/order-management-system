@@ -15,7 +15,7 @@ export default function NotFound() {
       </h2>
       
       <p className="text-gray-500 mb-8 max-w-sm mx-auto">
-        The status or ID you are looking for doesn't exist. It may have been moved or deleted.
+        The status or ID you are looking for doesn&apos;t exist. It may have been moved or deleted.
       </p>
 
       <Link

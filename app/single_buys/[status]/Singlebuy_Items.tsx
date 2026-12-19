@@ -13,6 +13,7 @@ import { formatDate } from "@/utils/format_date";
 import { useState } from "react";
 import Dropdown from "@/components/Dropdown";
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const Singlebuy_Items = ({ items }: { items: any[] }) => {
   const params = useParams();
   const status = params.status as string;

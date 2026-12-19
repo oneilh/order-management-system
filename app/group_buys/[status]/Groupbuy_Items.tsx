@@ -14,6 +14,7 @@ import { formatDate } from "@/utils/format_date";
 import StatusBadge from "@/components/StatusBadge";
 import Dropdown from "@/components/Dropdown";
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const Groupbuy_Items = ({ items }: { items: any[] }) => {
   const params = useParams();
   const status = params.status as string;

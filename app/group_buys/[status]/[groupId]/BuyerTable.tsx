@@ -7,6 +7,7 @@ import Badge from "@/components/Badge";
 import Checkbox from "@/components/Checkbox";
 
 type Props = {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   dataRows: any[];
 };
 

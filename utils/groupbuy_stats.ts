@@ -1,4 +1,12 @@
-export const calculateActiveStats = (groupBuys: any[]) => {
+interface GroupBuyStatItem {
+  total_amount_collected: number | string;
+  group_buy_order_units_quantity: number | string;
+  product: {
+    id: string | number;
+  };
+}
+
+export const calculateActiveStats = (groupBuys: GroupBuyStatItem[]) => {
   const noOrders = groupBuys.length;
 
   const totalMoney = groupBuys.reduce(
