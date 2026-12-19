@@ -1,8 +1,6 @@
 "use client";
 import { formatDate } from "@/utils/format_date";
 import { buyercol } from "./BuyerTableCol";
-import { ORDER_STATUSES } from "@/utils/dropdown/orderStatuses";
-import { useState } from "react";
 import Badge from "@/components/Badge";
 import Checkbox from "@/components/Checkbox";
 

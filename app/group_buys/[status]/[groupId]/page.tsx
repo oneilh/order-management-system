@@ -1,6 +1,4 @@
 import Breadcrumbs from "@/components/Breadcrumbs";
-import ProductDetails from "./ProductDetails";
-import ProductStats from "./ProductStats";
 import BuyersList from "./BuyersList";
 import { fetchGroupBuyOrders } from "@/utils/fetchGroupBuyOrders";
 import BuyerTable from "./BuyerTable";

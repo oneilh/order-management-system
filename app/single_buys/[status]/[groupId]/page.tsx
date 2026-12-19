@@ -1,8 +1,5 @@
-import BuyersList from "@/app/group_buys/[status]/[groupId]/BuyersList";
-import BuyerTable from "@/app/group_buys/[status]/[groupId]/BuyerTable";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
-import { fetchGroupBuyOrders } from "@/utils/fetchGroupBuyOrders";
 import { fetchSingleBuyOrders } from "@/utils/fetchSingleBuyOrders";
 
 import { notFound } from "next/navigation";

@@ -3,12 +3,10 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 
 import { RiLoopRightFill } from "react-icons/ri";
-import { GoClock } from "react-icons/go";
 import { HiOutlineCalendarDateRange } from "react-icons/hi2";
 import { MdNavigateNext } from "react-icons/md";
 import { formatItemCount } from "@/utils/format_item_count";
 import Avatar from "@/components/Avatar";
-import Status from "@/components/Status";
 import { formatDate } from "@/utils/format_date";
 import { useState } from "react";
 import Dropdown from "@/components/Dropdown";

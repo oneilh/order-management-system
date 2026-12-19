@@ -9,9 +9,7 @@ import { HiOutlineCalendarDateRange } from "react-icons/hi2";
 import { MdNavigateNext } from "react-icons/md";
 import { formatItemCount } from "@/utils/format_item_count";
 import Avatar from "@/components/Avatar";
-import Status from "@/components/Status";
 import { formatDate } from "@/utils/format_date";
-import StatusBadge from "@/components/StatusBadge";
 import Dropdown from "@/components/Dropdown";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

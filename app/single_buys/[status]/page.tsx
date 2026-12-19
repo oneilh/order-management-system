@@ -1,11 +1,9 @@
 import Completed from "@/components/stats/Completed";
-import Active from "@/components/stats/Active";
 import ToggleBtn from "@/components/ToggleBtn";
 
 import { getSingleBuys } from "@/utils/fetch_singlebuys";
 import { calculateActiveStats } from "@/utils/groupbuy_stats";
 import { notFound } from "next/navigation";
-import Groupbuy_Items from "@/app/group_buys/[status]/Groupbuy_Items";
 import Singlebuy_Items from "./Singlebuy_Items";
 
 type Props = {
